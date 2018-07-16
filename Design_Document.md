@@ -1,43 +1,45 @@
-# My App Name
-[1-2 sentence description of the app]
+# Find Your Friends
+Allows you to locate other users of the app. 
 ​
 ## Audience
-[Who cares/uses it? why?]
+People who want to locate other users or meet up with them in specific locations. 
 ​
 ## Experience
-A user opens the app... [complete this thought]
+A user opens the app to find the location of his/her friends or family. 
 ​
 # Technical
 ## Models
-[What data are we dealing with? What classes will we create for that data?]
+Updating the map, viewing the map. 
 ​
 ## Views
-[What custom views do we need to create? Include pictures of your prototypes/sketches!]
+MapView, LoginView, RefereshView. 
 ​
 ## Controllers
-[What controllers will we need? What will they do?]
+MapViewController, ViewController, LoginViewController. Each one does what it says in its respective name. 
 ​
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
 ​
 # Weekly Milestone
-## Week 4 - Usable Build
-[List of tasks needed to be complete before you can start user testing]
-- task 1
-- task 2
-- task 3
-- [...]
+## Tuesday - Basic Installations and Views
+Jack:
+- Navigation Bar
+- Login Screen (Has image of a map in the background)
+Ishaan:
+- Login Code
+- Navigation bar
+Liam:
+- Real time Location sharing
+Jun Hee:
+- Firebase stuff
+- Navigation bar
 ​
-## Week 5 - Finish Features
-[List of tasks to complete the implementation of features]
-- task 1
-- task 2
-- task 3
-- [...]
-​
-## Week 6 - Polish
-[List of tasks needed to polish and ship to the app store]
-- task 1
-- task 2
-- task 3
-- [...]
+## Wednesday - Finish a working Prototype
+Jack: 
+- Finished UI
+Ishaan:
+- Finish Login Code
+Liam:
+- Real time Location sharing
+Jun Hee:
+- Fix Firebase
