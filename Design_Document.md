@@ -22,24 +22,24 @@ MapViewController, ViewController, LoginViewController. Each one does what it sa
 ​
 # Weekly Milestone
 ## Tuesday - Basic Installations and Views
-Jack:
+- Jack:
 - Navigation Bar
 - Login Screen (Has image of a map in the background)
-Ishaan:
+- Ishaan:
 - Login Code
 - Navigation bar
-Liam:
+- Liam:
 - Real time Location sharing
-Jun Hee:
+- Jun Hee:
 - Firebase stuff
 - Navigation bar
 ​
 ## Wednesday - Finish a working Prototype
-Jack: 
+- Jack: 
 - Finished UI
-Ishaan:
+- Ishaan:
 - Finish Login Code
-Liam:
+- Liam:
 - Real time Location sharing
-Jun Hee:
+- Jun Hee:
 - Fix Firebase
